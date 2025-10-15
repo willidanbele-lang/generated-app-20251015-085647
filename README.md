@@ -2,7 +2,7 @@
 
 A sophisticated and visually stunning e-commerce application for selling small household appliances. Elec'trove is a modern e-commerce platform specializing in the sale of small household appliances. The application provides a seamless and delightful shopping experience, featuring a beautiful product showcase, intuitive filtering, and a clean, minimalist design.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/willidanbele-lang/generated-app-20251015-085647)
 
 ## ✨ Key Features
 
@@ -94,4 +94,4 @@ After deployment, Wrangler will provide you with the URL to your live applicatio
 
 Alternatively, you can deploy directly from your GitHub repository using the button below.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/willidanbele-lang/generated-app-20251015-085647)
